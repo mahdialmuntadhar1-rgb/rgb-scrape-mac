@@ -1,0 +1,6 @@
+{
+  "name": "Iraqi Business Data Platform",
+  "description": "A modern production-ready business discovery, scraping, normalization, deduplication, and verification pipeline for Iraqi business listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
